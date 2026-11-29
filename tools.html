@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free CDN Tools | CDN Checker, Speed Test & Comparison - cdnfind.com</title>
+    <meta name="description" content="Free CDN tools including CDN checker, speed test, and provider comparison. Test CDN performance and find the best CDN for your website at cdnfind.com.">
+    <meta name="keywords" content="free CDN tools, CDN checker tool, CDN speed test, CDN provider comparison, cdnfind.com">
+    <meta name="robots" content="index, follow">
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Free CDN Tools",
+        "url": "https://cdnfind.com/tools.html",
+        "description": "Free CDN tools including CDN checker, speed test, and provider comparison.",
+        "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://cdnfind.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "CDN Tools",
+                    "item": "https://cdnfind.com/tools.html"
+                }
+            ]
+        }
+    }
+    </script>
+    <!-- Native CSS Only -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 50;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 32px;
+            width: auto;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1d4ed8;
+        }
+
+        .desktop-nav {
+            display: none;
+            gap: 24px;
+        }
+
+        .desktop-nav a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #1f2937;
+            transition: color 0.2s;
+        }
+
+        .desktop-nav a:hover, .desktop-nav a.active {
+            color: #1d4ed8;
+        }
+
+        .menu-btn {
+            background: none;
+            border: none;
+            color: #1f2937;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .mobile-nav {
+            display: none;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 16px;
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 8px 0;
+            text-decoration: none;
+            font-weight: 500;
+            color: #1f2937;
+            transition: color 0.2s;
+        }
+
+        .mobile-nav a:hover, .mobile-nav a.active {
+            color: #1d4ed8;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background-color: #ffffff;
+            padding: 16px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .breadcrumb-nav {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .breadcrumb-nav a {
+            color: #6b7280;
+            text-decoration: none;
+        }
+
+        .breadcrumb-nav a:hover {
+            color: #1d4ed8;
+        }
+
+        .breadcrumb-nav span {
+            margin: 0 8px;
+        }
+
+        .breadcrumb-active {
+            color: #1d4ed8;
+            font-weight: 500;
+        }
+
+        /* Main Content */
+        .tools-main {
+            padding: 64px 0;
+        }
+
+        .page-title {
+            font-size: 40px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .page-subtitle {
+            font-size: 18px;
+            color: #6b7280;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 48px;
+        }
+
+        /* Enhanced Tool Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        .tool-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 24px;
+            transition: all 0.3s ease;
+        }
+
+        .tool-card:hover {
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .tool-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 24px;
+            color: #ffffff;
+        }
+
+        .icon-blue {
+            background-color: #dbeafe;
+            color: #1d4ed8;
+        }
+
+        .icon-green {
+            background-color: #dcfce7;
+            color: #16a34a;
+        }
+
+        .icon-purple {
+            background-color: #f3e8ff;
+            color: #8b5cf6;
+        }
+
+        .icon-orange {
+            background-color: #fff7ed;
+            color: #ea580c;
+        }
+
+        .icon-red {
+            background-color: #fee2e2;
+            color: #dc2626;
+        }
+
+        .icon-teal {
+            background-color: #ccfbff;
+            color: #14b8a6;
+        }
+
+        .tool-card h3 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .tool-card p {
+            color: #4b5563;
+            margin-bottom: 24px;
+        }
+
+        .tool-features {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+
+        .tool-features li {
+            margin-bottom: 8px;
+            color: #4b5563;
+        }
+
+        .tool-features li:before {
+            content: "✓";
+            color: #16a34a;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .tool-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            color: #ffffff;
+            transition: background-color 0.2s;
+        }
+
+        .btn-blue {
+            background-color: #1d4ed8;
+        }
+
+        .btn-blue:hover {
+            background-color: #1e40af;
+        }
+
+        .btn-green {
+            background-color: #16a34a;
+        }
+
+        .btn-green:hover {
+            background-color: #15803d;
+        }
+
+        .btn-purple {
+            background-color: #8b5cf6;
+        }
+
+        .btn-purple:hover {
+            background-color: #7c3aed;
+        }
+
+        .btn-orange {
+            background-color: #ea580c;
+        }
+
+        .btn-orange:hover {
+            background-color: #c2410c;
+        }
+
+        .btn-red {
+            background-color: #dc2626;
+        }
+
+        .btn-red:hover {
+            background-color: #b91c1c;
+        }
+
+        .btn-teal {
+            background-color: #14b8a6;
+        }
+
+        .btn-teal:hover {
+            background-color: #0f766e;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            background-color: #f3f4f6;
+            padding: 64px 0;
+        }
+
+        .faq-title {
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .faq-item {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 24px;
+        }
+
+        .faq-item h3 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .faq-item p {
+            color: #4b5563;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: #ffffff;
+            padding: 64px 0 32px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+        }
+
+        .footer-column h4 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .footer-column p {
+            color: #d1d5db;
+            margin-bottom: 16px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 8px;
+        }
+
+        .footer-column a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-column a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            margin-top: 48px;
+            padding-top: 32px;
+            text-align: center;
+            color: #d1d5db;
+            font-size: 14px;
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .desktop-nav {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+
+            .tools-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .tools-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <img src="/assets/logo.png" alt="CDNFind Logo">
+                <span class="logo-text">CDNFind</span>
+            </a>
+            <nav class="desktop-nav">
+                <a href="/">Home</a>
+                <a href="/tools.html" class="active">CDN Tools</a>
+                <a href="/guides.html">Guides</a>
+                <a href="/about.html">About Us</a>
+                <a href="/privacy.html">Privacy Policy</a>
+            </nav>
+            <button id="menuBtn" class="menu-btn">☰</button>
+        </div>
+        <div id="mobileMenu" class="mobile-nav">
+            <nav>
+                <a href="/">Home</a>
+                <a href="/tools.html" class="active">CDN Tools</a>
+                <a href="/guides.html">Guides</a>
+                <a href="/about.html">About Us</a>
+                <a href="/privacy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <section class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="/">Home</a>
+                <span>/</span>
+                <span class="breadcrumb-active">CDN Tools</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Main Tools Content -->
+    <section class="tools-main">
+        <div class="container">
+            <h1 class="page-title">Free CDN Tools</h1>
+            <p class="page-subtitle">Our collection of free, easy-to-use CDN tools helps you test, analyze, and optimize your CDN performance for faster website loading.</p>
+            
+            <div class="tools-grid">
+                <!-- Enhanced CDN Checker Tool -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-blue">🔍</div>
+                    <h3>CDN Checker</h3>
+                    <p>Instantly check if a website is using a CDN and identify the provider (Cloudflare, Akamai, Fastly, etc.). Our advanced algorithm analyzes DNS records and HTTP headers for 99.9% accuracy.</p>
+                    <ul class="tool-features">
+                        <li>Identify CDN provider and version</li>
+                        <li>Check CDN status in real-time</li>
+                        <li>Analyze HTTP response headers</li>
+                        <li>DNS record inspection</li>
+                        <li>Free & unlimited use</li>
+                        <li>Export results as JSON/CSV</li>
+                    </ul>
+                    <a href="/tools/cdn-checker.html" class="tool-btn btn-blue">Use CDN Checker</a>
+                </div>
+
+                <!-- Enhanced CDN Speed Test -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-green">⚡</div>
+                    <h3>CDN Speed Test</h3>
+                    <p>Test the performance of any CDN provider across multiple regions and get detailed speed metrics (latency, download speed, upload speed, jitter, and packet loss).</p>
+                    <ul class="tool-features">
+                        <li>Test from 50+ global locations</li>
+                        <li>Detailed speed reports with graphs</li>
+                        <li>Compare multiple CDNs side-by-side</li>
+                        <li>Export results as CSV/PDF</li>
+                        <li>Historical performance tracking</li>
+                        <li>API access for developers</li>
+                    </ul>
+                    <a href="/tools/cdn-speed-test.html" class="tool-btn btn-green">Test CDN Speed</a>
+                </div>
+
+                <!-- Enhanced CDN Comparison -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-purple">📊</div>
+                    <h3>CDN Comparison</h3>
+                    <p>Compare top CDN providers by price, features, performance, and customer support to find the best fit for your website traffic and budget.</p>
+                    <ul class="tool-features">
+                        <li>Compare 25+ CDN providers</li>
+                        <li>Side-by-side feature comparison</li>
+                        <li>Updated 2024 pricing data</li>
+                        <li>Performance benchmarking</li>
+                        <li>Custom comparison filters</li>
+                        <li>Save and share comparisons</li>
+                    </ul>
+                    <a href="/tools/cdn-comparison.html" class="tool-btn btn-purple">Compare CDNs</a>
+                </div>
+
+                <!-- Enhanced CDN Latency Test -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-orange">⏱️</div>
+                    <h3>CDN Latency Test</h3>
+                    <p>Measure CDN latency across different geographic regions to optimize your CDN routing for faster global access and better user experience.</p>
+                    <ul class="tool-features">
+                        <li>Test 50+ global locations</li>
+                        <li>Latency heatmap visualization</li>
+                        <li>Historical data tracking (30 days)</li>
+                        <li>Peak/off-peak comparison</li>
+                        <li>Automatic alert system</li>
+                        <li>Integration with monitoring tools</li>
+                    </ul>
+                    <a href="/tools/cdn-latency-test.html" class="tool-btn btn-orange">Test Latency</a>
+                </div>
+
+                <!-- Enhanced CDN Cache Checker -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-red">🗄️</div>
+                    <h3>CDN Cache Checker</h3>
+                    <p>Check if your website's static assets are properly cached by your CDN to ensure maximum performance gains and reduce origin server load.</p>
+                    <ul class="tool-features">
+                        <li>Check cache status of all assets</li>
+                        <li>Identify uncached resources</li>
+                        <li>Cache TTL recommendations</li>
+                        <li>Cache hit/miss ratio calculation</li>
+                        <li>Automated cache optimization tips</li>
+                        <li>Bulk URL checking capability</li>
+                    </ul>
+                    <a href="/tools/cdn-cache-checker.html" class="tool-btn btn-red">Check Cache</a>
+                </div>
+
+                <!-- Enhanced CDN Pricing Calculator -->
+                <div class="tool-card">
+                    <div class="tool-icon icon-teal">💰</div>
+                    <h3>CDN Pricing Calculator</h3>
+                    <p>Calculate the cost of using different CDN providers based on your monthly bandwidth usage, traffic volume, and additional features.</p>
+                    <ul class="tool-features">
+                        <li>Compare pricing of 30+ CDNs</li>
+                        <li>Custom bandwidth input (GB/TB)</li>
+                        <li>Cost savings calculator</li>
+                        <li>Enterprise pricing estimator</li>
+                        <li>Multi-year cost projection</li>
+                        <li>Export quotes as PDF</li>
+                    </ul>
+                    <a href="/tools/cdn-pricing-calculator.html" class="tool-btn btn-teal">Calculate Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="faq-title">Frequently Asked Questions About CDN Tools</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>What is a CDN checker tool?</h3>
+                    <p>A CDN checker tool analyzes a website's DNS records, IP addresses, and HTTP response headers to determine if it's using a Content Delivery Network (CDN) and identify the specific provider (e.g., Cloudflare, Akamai, Fastly, StackPath). Our tool provides detailed information about the CDN configuration and performance.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Are your CDN tools really free to use?</h3>
+                    <p>Yes, all our CDN tools are 100% free to use with no registration, no limits on usage, and no hidden fees. We do not require any personal information to use our basic tools. For enterprise features like API access and historical data exports, we offer premium plans at competitive prices.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How accurate are your CDN speed test results?</h3>
+                    <p>Our CDN speed test uses real-time data from multiple global servers (50+ locations) to measure latency, download/upload speed, jitter, and packet loss. We perform multiple test iterations to ensure accuracy and eliminate network anomalies. Results are updated every few seconds to reflect current network conditions.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can I use your tools for commercial purposes?</h3>
+                    <p>Yes, our free tools can be used for commercial purposes including website audits, client reports, and performance analysis. We only ask that you do not abuse our systems (e.g., excessive API calls) and provide attribution when possible. For high-volume commercial use, please contact us for an enterprise license.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>CDNFind</h4>
+                    <p>Your trusted source for free CDN tools, performance testing, and expert guides. Helping website owners optimize their CDN strategy since 2024.</p>
+                    <p>© 2024 CDNFind (cdnfind.com). All rights reserved.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="/tools/cdn-checker.html">CDN Checker</a></li>
+                        <li><a href="/tools/cdn-speed-test.html">CDN Speed Test</a></li>
+                        <li><a href="/tools/cdn-comparison.html">CDN Comparison</a></li>
+                        <li><a href="/tools/cdn-latency-test.html">CDN Latency Test</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/guides.html">CDN Guides</a></li>
+                        <li><a href="/about.html">About Us</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                        <li><a href="/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/privacy.html">Privacy Policy</a></li>
+                        <li><a href="/terms.html">Terms of Service</a></li>
+                        <li><a href="/disclaimer.html">Disclaimer</a></li>
+                        <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>cdnfind.com is not affiliated with any CDN provider. All trademarks are the property of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', function() {
+            mobileMenu.style.display = mobileMenu.style.display === 'block' ? 'none' : 'block';
+        });
+
+        // Enhanced tool card hover effects (optional)
+        const toolCards = document.querySelectorAll('.tool-card');
+        toolCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.boxShadow = '0 8px 16px rgba(0,0,0,0.1)';
+                this.style.transform = 'translateY(-5px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.boxShadow = '0 2px 4px rgba(0,0,0,0.1)';
+                this.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>

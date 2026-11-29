@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ad Publishing Request - Global Advertising Platform</title>
+<meta name="description" content="Submit your advertisement publishing request with product details, campaign schedule, ad content and payment information for global advertising services.">
+<meta name="keywords" content="advertising, publish ad, global ads, payment, advertising request">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Global Advertising Platform">
+<link rel="canonical" href="https://yourdomain.com/publish-request">
+<meta property="og:title" content="Ad Publishing Request Form">
+<meta property="og:description" content="Submit your advertisement publishing request with complete details for global advertising campaigns.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{
+    height:100%;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(180deg,#f8fafc 0%,#e2e8f0 100%);
+    color:#1e293b;
+    font-display:swap;
+    line-height:1.6;
+    min-height:100vh;
+}
+.container{
+    width:100%;
+    max-width:1660px;
+    margin:0 auto;
+    padding:0 20px;
+}
+.ad-banner{
+    width:100%;
+    background:#fff;
+    padding:10px 0;
+    text-align:center;
+    border:none;
+}
+.ad-top{
+    border-bottom:1px solid #e2e8f0;
+    margin-bottom:20px;
+}
+.ad-bottom{
+    border-top:1px solid #e2e8f0;
+    margin-top:20px;
+}
+.ad-box{
+    width:100%;
+    max-width:1660px;
+    margin:0 auto;
+    border-radius:10px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#f1f5f9;
+    min-height:90px;
+}
+.ad-box ins,.ad-box a{
+    display:block;
+    width:100%;
+    height:auto;
+    text-decoration:none;
+}
+.payment-link-banner {
+    background:linear-gradient(135deg,#eff6ff 0%,#dbeafe 100%);
+    border:1px solid #bfdbfe;
+    border-radius:16px;
+    padding:20px;
+    margin:0 auto 30px;
+    max-width:800px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(37,99,235,0.1);
+}
+.payment-link-banner p{
+    font-size:16px;
+    color:#1e40af;
+    margin-bottom:12px;
+    font-weight:500;
+}
+.payment-link-btn{
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    padding:12px 24px;
+    border-radius:12px;
+    text-decoration:none;
+    transition:all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow:0 4px 12px rgba(37,99,235,0.2);
+}
+.payment-link-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(37,99,235,0.3);
+}
+.form-bottom-payment-link {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+.form-bottom-payment-link p {
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 10px;
+}
+.form-bottom-payment-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(37,99,235,0.2);
+}
+.form-bottom-payment-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37,99,235,0.3);
+}
+.header{
+    text-align:center;
+    padding:70px 0 40px;
+}
+.header-icon{
+    font-size:80px;
+    font-weight:800;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+.header h1{
+    font-size:40px;
+    font-weight:600;
+    color:#0f172a;
+    margin:0 0 24px;
+    line-height:1.2;
+}
+.header p{
+    font-size:18px;
+    color:#475569;
+    max-width:700px;
+    margin:0 auto;
+    line-height:1.8;
+}
+.btn-group {
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+.home-btn, .payment-btn {
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    font-size:17px;
+    padding:18px 42px;
+    border-radius:14px;
+    text-decoration:none;
+    transition:all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow:0 4px 12px rgba(37,99,235,0.2);
+}
+.home-btn:hover, .payment-btn:hover {
+    background:#1d4ed8;
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(37,99,235,0.3);
+}
+.form-container{
+    background:#fff;
+    border-radius:24px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.05);
+    padding:45px;
+    max-width:800px;
+    margin:0 auto 60px;
+    border:1px solid #f1f5f9;
+}
+.form-section{
+    margin-bottom:40px;
+    padding-bottom:30px;
+    border-bottom:1px solid #e2e8f0;
+    position:relative;
+}
+.form-section:last-child{
+    border-bottom:none;
+    margin-bottom:20px;
+    padding-bottom:0;
+}
+.form-section h2{
+    font-size:26px;
+    font-weight:600;
+    color:#1e293b;
+    margin-bottom:25px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.form-section h2::before{
+    content:"";
+    display:block;
+    width:4px;
+    height:26px;
+    background:#2563eb;
+    border-radius:4px;
+}
+.form-group{
+    margin-bottom:22px;
+}
+.form-group label{
+    display:block;
+    font-size:15px;
+    font-weight:500;
+    color:#334155;
+    margin-bottom:8px;
+    transition:color 0.2s ease;
+}
+.form-group:focus-within label{
+    color:#2563eb;
+}
+.form-group label .required{
+    color:#ef4444;
+    margin-left:4px;
+}
+.form-control{
+    width:100%;
+    padding:14px 18px;
+    border:1px solid #e2e8f0;
+    border-radius:14px;
+    font-size:16px;
+    color:#1e293b;
+    background:#f8fafc;
+    transition:all 0.3s ease;
+}
+.form-control:focus{
+    outline:none;
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,0.15);
+    background:#fff;
+    transform:translateY(-1px);
+}
+textarea.form-control{
+    min-height:120px;
+    resize:vertical;
+    line-height:1.5;
+}
+select.form-control{
+    appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23475569' viewBox='0 0 16 16'%3E%3Cpath d='M8 11.5l-6-6 1.5-1.5L8 8.5l4.5-4.5L14 5.5l-6 6z'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;
+    background-position:right 18px center;
+    padding-right:45px;
+}
+input[type="date"],
+input[type="datetime-local"]{
+    font-family:inherit;
+}
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:22px;
+}
+.submit-btn{
+    width:100%;
+    background:#2563eb;
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    padding:18px 42px;
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+    transition:all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-top:10px;
+}
+.submit-btn:hover{
+    background:#1d4ed8;
+}
+.submit-btn:active{
+    transform:translateY(0);
+}
+.submit-btn:disabled{
+    background:#94a3b8;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+}
+.form-message{
+    margin-top:20px;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    font-size:16px;
+    display:none;
+    font-weight:500;
+}
+.form-message.success{
+    background:#ecfdf5;
+    color:#065f46;
+    border:1px solid #a7f3d0;
+    display:block;
+}
+.form-message.error{
+    background:#fef2f2;
+    color:#991b1b;
+    border:1px solid #fecdd3;
+    display:block;
+}
+@media(max-width:992px){
+    .container{padding:0 20px;}
+    .ad-box{max-width:100%;}
+    .header{padding:50px 0 30px;}
+    .header-icon{font-size:60px;}
+    .header h1{font-size:28px;}
+    .form-container{padding:35px 25px;}
+    .form-section h2{font-size:22px;}
+    .form-grid{grid-template-columns:1fr;}
+    .payment-link-banner {padding:15px}
+    .payment-link-btn {padding:10px 20px;font-size:15px}
+    .btn-group {gap:10px}
+    .home-btn, .payment-btn {padding:14px 30px;font-size:16px}
+}
+@media(max-width:768px){
+    .header{padding:40px 0 25px;}
+    .header p{font-size:16px;}
+    .form-container{padding:30px 20px;margin-bottom:40px;}
+    .submit-btn{padding:16px 30px;font-size:16px;}
+    .btn-group {flex-direction:column;align-items:center}
+    .home-btn, .payment-btn {width:100%;max-width:280px}
+}
+@media(max-width:480px){
+    .container{padding:0 10px;}
+    .header h1{font-size:24px;}
+    .form-control{padding:12px 16px;font-size:15px;}
+    .form-section{margin-bottom:30px;padding-bottom:20px;}
+}
+</style>
+</head>
+
+<body>
+<div class="ad-banner ad-top">
+  <div class="ad-box">
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+  </div>
+</div>
+
+<div class="container">
+  <div class="payment-link-banner">
+    <p>Need to complete payment for your advertisement? Click below to access our secure payment portal.</p>
+    <a href="https://yourdomain.com/payment" class="payment-link-btn" target="_blank" rel="noopener noreferrer">Go to Secure Payment Page</a>
+  </div>
+
+  <div class="header">
+    <div class="header-icon">📝</div>
+    <h1>Advertisement Publishing Request</h1>
+    <p>Complete the form below to submit your advertisement publishing request. All required fields must be filled for timely processing of your campaign.</p>
+    <div class="btn-group">
+      <a href="/" class="home-btn" rel="noopener noreferrer">Back to Main Page</a>
+      <a href="https://yourdomain.com/payment" class="payment-btn" target="_blank" rel="noopener noreferrer">Complete Payment</a>
+    </div>
+  </div>
+
+  <div class="form-container">
+    <form id="publishForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="to" value="woooair@gmail.com">
+      <input type="hidden" name="subject" value="New Ad Publishing Request">
+      <input type="hidden" name="redirect" value="https://yourdomain.com/thank-you">
+      <input type="hidden" name="from_name" value="Ad Publishing System">
+
+      <div class="form-section">
+        <h2>Product & Requirements</h2>
+        <div class="form-group">
+          <label for="product_info">Product/Service Information <span class="required">*</span></label>
+          <textarea id="product_info" name="product_info" class="form-control" placeholder="Describe your product, service or offering (features, target audience, unique selling points)" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="requirements">Specific Requirements <span class="required">*</span></label>
+          <textarea id="requirements" name="requirements" class="form-control" placeholder="Ad format, placement, targeting criteria, special instructions or design requests" required></textarea>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="start_date">Campaign Start Date (MM/DD/YYYY) <span class="required">*</span></label>
+            <input type="date" id="start_date" name="start_date" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="end_date">Campaign End Date (MM/DD/YYYY) <span class="required">*</span></label>
+            <input type="date" id="end_date" name="end_date" class="form-control" required>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2>Advertisement Content</h2>
+        <div class="form-group">
+          <label for="ad_title">Ad Title <span class="required">*</span></label>
+          <input type="text" id="ad_title" name="ad_title" class="form-control" placeholder="Compelling advertisement headline (max 100 characters)" maxlength="100" required>
+        </div>
+        <div class="form-group">
+          <label for="ad_content">Ad Content <span class="required">*</span></label>
+          <textarea id="ad_content" name="ad_content" class="form-control" placeholder="Full advertisement content (HTML is allowed for formatted content)" required></textarea>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2>Client Information</h2>
+        <div class="form-group">
+          <label for="client_name">Client / Company Name <span class="required">*</span></label>
+          <input type="text" id="client_name" name="client_name" class="form-control" placeholder="Your full name or company legal name" required>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Primary contact email address" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-control" placeholder="Phone number with country code (e.g., +1 555 123 4567)">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="additional_contact">Additional Contact (WhatsApp/Skype/Telegram)</label>
+          <input type="text" id="additional_contact" name="additional_contact" class="form-control" placeholder="Alternative contact method for urgent communication">
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h2>Payment Information</h2>
+        <div class="form-group">
+          <label for="payment_status">Payment Status <span class="required">*</span></label>
+          <select id="payment_status" name="payment_status" class="form-control" required>
+            <option value="" disabled selected>Select payment status</option>
+            <option value="Paid">Paid (Payment completed)</option>
+            <option value="Pending">Pending (Will pay shortly)</option>
+            <option value="To Be Confirmed">To Be Confirmed (Need payment details)</option>
+          </select>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="payment_amount">Payment Amount (USD) <span class="required">*</span></label>
+            <input type="number" id="payment_amount" name="payment_amount" class="form-control" placeholder="0.00" step="0.01" min="0" required>
+          </div>
+          <div class="form-group">
+            <label for="payment_method">Payment Method <span class="required">*</span></label>
+            <select id="payment_method" name="payment_method" class="form-control" required>
+              <option value="" disabled selected>Select payment method</option>
+              <option value="Apple Pay">Apple Pay</option>
+              <option value="Google Pay">Google Pay</option>
+              <option value="PayPal">PayPal</option>
+              <option value="Stripe">Stripe</option>
+              <option value="Bitcoin (BTC)">Bitcoin (BTC)</option>
+              <option value="Ethereum (ETH)">Ethereum (ETH)</option>
+              <option value="USDT (TRC20)">USDT (TRC20)</option>
+              <option value="Solana (SOL)">Solana (SOL)</option>
+              <option value="WeChat Pay">WeChat Pay</option>
+              <option value="Alipay">Alipay</option>
+              <option value="Other">Other (specify in notes)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="payment_datetime">Payment Date & Time (MM/DD/YYYY HH:MM) <span class="required">*</span></label>
+          <input type="datetime-local" id="payment_datetime" name="payment_datetime" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="payment_notes">Payment Reference / Notes</label>
+          <textarea id="payment_notes" name="payment_notes" class="form-control" placeholder="Transaction ID, payment reference number, remarks or additional payment details"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">Submit Publishing Request</button>
+      <div class="form-message" id="formMessage"></div>
+
+      <div class="form-bottom-payment-link">
+        <p>Ready to complete your payment? Click below to proceed to our secure payment gateway.</p>
+        <a href="https://yourdomain.com/payment" class="form-bottom-payment-btn" target="_blank" rel="noopener noreferrer">Proceed to Secure Payment</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="ad-banner ad-bottom">
+  <div class="ad-box">
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.documentElement.lang = 'en-US';
+  document.documentElement.dir = 'ltr';
+
+  const form = document.getElementById('publishForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const formMessage = document.getElementById('formMessage');
+  const startDate = document.getElementById('start_date');
+  const endDate = document.getElementById('end_date');
+  const paymentAmount = document.getElementById('payment_amount');
+
+  endDate.addEventListener('change', function() {
+    if (startDate.value && endDate.value && endDate.value < startDate.value) {
+      alert("Campaign end date cannot be earlier than the start date");
+      endDate.value = startDate.value;
+    }
+  });
+
+  paymentAmount.addEventListener('input', function() {
+    if (this.value < 0) this.value = 0;
+    if (this.value) this.value = parseFloat(this.value).toFixed(2);
+  });
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Submitting...";
+    formMessage.className = "form-message";
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        formMessage.className = "form-message success";
+        formMessage.textContent = "Your request has been submitted successfully! We will review your information and contact you shortly to confirm your advertisement publishing details.";
+        form.reset();
+        formMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        throw new Error(result.message || "Failed to submit your request");
+      }
+    } catch (error) {
+      formMessage.className = "form-message error";
+      formMessage.textContent = `Error: ${error.message}. Please check your information and try again, or contact us directly at woooair@gmail.com.`;
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Submit Publishing Request";
+      setTimeout(() => {
+        formMessage.className = "form-message";
+      }, 10000);
+    }
+  });
+
+  const formControls = document.querySelectorAll('.form-control');
+  formControls.forEach(control => {
+    control.addEventListener('focus', () => {
+      control.style.transform = 'translateY(-2px)';
+    });
+    control.addEventListener('blur', () => {
+      if (!control.value) control.style.transform = 'translateY(0)';
+    });
+  });
+});
+</script>
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                      Submitting...";
+    formMessage.className = "form-message";
+    
+    try{
+      // Submit Form
+      const response = await fetch(form.action,{
+        method: 'POST',
+        body: new FormData(form),
+        headers: {'Accept':'application/json'}
+      });
+      
+      const result = await response.json();
+      
+      if(result.success){
+        // Success Feedback
+        formMessage.className = "form-message success";
+        formMessage.textContent = "Your request has been submitted successfully! We will review your information and contact you shortly to confirm your advertisement publishing details.";
+        form.reset();
+        
+        // Scroll to message for mobile users
+        formMessage.scrollIntoView({behavior: 'smooth', block: 'center'});
+      }else{
+        throw new Error(result.message || "Failed to submit your request");
+      }
+    }catch(error){
+      // Error Feedback
+      formMessage.className = "form-message error";
+      formMessage.textContent = `Error: ${error.message}. Please check your information and try again, or contact us directly at woooair@gmail.com.`;
+    }finally{
+      // Reset Button
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Submit Publishing Request";
+      
+      // Auto-hide message after 10 seconds
+      setTimeout(()=>{
+        formMessage.className = "form-message";
+      }, 10000);
+    }
+  });
+
+  // Add subtle animations to form fields on focus
+  const formControls = document.querySelectorAll('.form-control');
+  formControls.forEach(control => {
+    control.addEventListener('focus', function(){
+      this.style.transform = 'translateY(-2px)';
+    });
+    control.addEventListener('blur', function(){
+      if(!this.value) {
+        this.style.transform = 'translateY(0)';
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>

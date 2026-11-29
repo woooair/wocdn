@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDNFind - Best CDN Tools & Checker | Free CDN Testing 2024 - cdnfind.com</title>
+    <meta name="description" content="CDNFind provides free CDN checker tools, CDN performance testing, and expert guides to help you choose the best CDN for your website. Boost speed with our CDN tools!">
+    <meta name="keywords" content="CDN checker, free CDN tool, CDN performance test, best CDN 2024, CDN finder, cdnfind.com">
+    <meta name="author" content="CDNFind Team">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <!-- OG Tags for Social Media Optimization -->
+    <meta property="og:title" content="CDNFind - Free CDN Tools & Checker | cdnfind.com">
+    <meta property="og:description" content="Free CDN checker tools to test performance, find the best CDN provider, and optimize your website speed.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cdnfind.com">
+    <meta property="og:image" content="https://cdnfind.com/assets/og-image.jpg">
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CDNFind - Best CDN Tools & Checker | cdnfind.com">
+    <meta name="twitter:description" content="Free CDN checker tools for performance testing and CDN provider comparison.">
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Website",
+        "name": "CDNFind",
+        "url": "https://cdnfind.com",
+        "description": "CDNFind provides free CDN checker tools, CDN performance testing, and expert guides to help you choose the best CDN for your website.",
+        "keywords": "CDN checker, free CDN tool, CDN performance test, best CDN 2024, CDN finder",
+        "publisher": {
+            "@type": "Organization",
+            "name": "CDNFind",
+            "url": "https://cdnfind.com",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://cdnfind.com/assets/logo.png"
+            }
+        }
+    }
+    </script>
+    <!-- Native CSS (No External Dependencies) -->
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f9fafb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 50;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 32px;
+            width: auto;
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1d4ed8;
+        }
+
+        /* Navigation */
+        .desktop-nav {
+            display: none;
+            gap: 24px;
+        }
+
+        .desktop-nav a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #1f2937;
+            transition: color 0.2s;
+        }
+
+        .desktop-nav a:hover, .desktop-nav a.active {
+            color: #1d4ed8;
+        }
+
+        .menu-btn {
+            background: none;
+            border: none;
+            color: #1f2937;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .mobile-nav {
+            display: none;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 16px;
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 8px 0;
+            text-decoration: none;
+            font-weight: 500;
+            color: #1f2937;
+            transition: color 0.2s;
+        }
+
+        .mobile-nav a:hover, .mobile-nav a.active {
+            color: #1d4ed8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #1d4ed8;
+            color: #ffffff;
+            padding: 64px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 32px;
+        }
+
+        .btn-primary {
+            background-color: #ffffff;
+            color: #1d4ed8;
+            font-weight: bold;
+            padding: 12px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: #f3f4f6;
+        }
+
+        /* Tools Section */
+        .tools-section {
+            padding: 64px 0;
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .tool-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 24px;
+            transition: box-shadow 0.2s;
+        }
+
+        .tool-card:hover {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .tool-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+
+        .tool-card h3 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .tool-card p {
+            color: #4b5563;
+            margin-bottom: 16px;
+        }
+
+        .tool-card a {
+            color: #1d4ed8;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .tool-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Features Section */
+        .features-section {
+            background-color: #f3f4f6;
+            padding: 64px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 16px;
+        }
+
+        .feature-icon {
+            background-color: #1d4ed8;
+            color: #ffffff;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 20px;
+        }
+
+        .feature-content h3 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .feature-content p {
+            color: #4b5563;
+        }
+
+        /* Guides Section */
+        .guides-section {
+            padding: 64px 0;
+        }
+
+        .guides-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .guide-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .guide-card:hover {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .guide-card img {
+            width: 100%;
+            height: 192px;
+            object-fit: cover;
+        }
+
+        .guide-content {
+            padding: 24px;
+        }
+
+        .guide-content h3 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .guide-content p {
+            color: #4b5563;
+            margin-bottom: 16px;
+        }
+
+        .guide-content a {
+            color: #1d4ed8;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .guide-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Cookie Banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #1f2937;
+            color: #ffffff;
+            padding: 16px;
+            display: none;
+            z-index: 9999;
+        }
+
+        .cookie-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .cookie-banner p {
+            font-size: 14px;
+        }
+
+        .cookie-banner a {
+            color: #93c5fd;
+            text-decoration: none;
+        }
+
+        .cookie-banner a:hover {
+            text-decoration: underline;
+        }
+
+        .btn-cookie {
+            background-color: #1d4ed8;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-cookie:hover {
+            background-color: #1e40af;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: #ffffff;
+            padding: 64px 0 32px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px;
+        }
+
+        .footer-column h4 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .footer-column p {
+            color: #d1d5db;
+            margin-bottom: 16px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column li {
+            margin-bottom: 8px;
+        }
+
+        .footer-column a {
+            color: #d1d5db;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-column a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            margin-top: 48px;
+            padding-top: 32px;
+            text-align: center;
+            color: #d1d5db;
+            font-size: 14px;
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .desktop-nav {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: none;
+            }
+
+            .tools-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .guides-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .cookie-container {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 {
+                font-size: 48px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="/" class="logo">
+                <img src="/assets/logo.png" alt="CDNFind Logo">
+                <span class="logo-text">CDNFind</span>
+            </a>
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <a href="/" class="active">Home</a>
+                <a href="/tools.html">CDN Tools</a>
+                <a href="/guides.html">Guides</a>
+                <a href="/about.html">About Us</a>
+                <a href="/privacy.html">Privacy Policy</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="menu-btn">☰</button>
+        </div>
+        <!-- Mobile Navigation Menu -->
+        <div id="mobileMenu" class="mobile-nav">
+            <nav>
+                <a href="/" class="active">Home</a>
+                <a href="/tools.html">CDN Tools</a>
+                <a href="/guides.html">Guides</a>
+                <a href="/about.html">About Us</a>
+                <a href="/privacy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Best Free CDN Checker Tools for 2024</h1>
+            <p>Test CDN performance, find the right CDN provider, and optimize your website speed with our free, easy-to-use CDN tools at CDNFind.</p>
+            <a href="/tools.html" class="btn-primary">Try CDN Tools Now</a>
+        </div>
+    </section>
+
+    <!-- Core Tools Section -->
+    <section class="tools-section">
+        <div class="container">
+            <h2 class="section-title">Our Top CDN Tools</h2>
+            <div class="tools-grid">
+                <!-- CDN Checker Tool -->
+                <div class="tool-card">
+                    <img src="/assets/cdn-checker.png" alt="CDN Checker Tool">
+                    <h3>CDN Checker</h3>
+                    <p>Check if a website is using a CDN and identify the provider with our free CDN checker tool. Real-time detection with 99.9% accuracy.</p>
+                    <a href="/tools/cdn-checker.html">Use Tool →</a>
+                </div>
+                <!-- CDN Speed Test Tool -->
+                <div class="tool-card">
+                    <img src="/assets/cdn-speed-test.png" alt="CDN Speed Test Tool">
+                    <h3>CDN Speed Test</h3>
+                    <p>Test the performance of any CDN provider and compare speed across different regions. Get detailed latency and throughput metrics.</p>
+                    <a href="/tools/cdn-speed-test.html">Use Tool →</a>
+                </div>
+                <!-- CDN Comparison Tool -->
+                <div class="tool-card">
+                    <img src="/assets/cdn-compare.png" alt="CDN Provider Comparison Tool">
+                    <h3>CDN Comparison</h3>
+                    <p>Compare top CDN providers (Cloudflare, Akamai, Fastly) by price, features, and performance. Updated 2024 pricing and feature matrix.</p>
+                    <a href="/tools/cdn-comparison.html">Use Tool →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose CDNFind?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <div class="feature-content">
+                        <h3>100% Free Tools</h3>
+                        <p>All our CDN checker and testing tools are completely free to use, no registration required. Unlimited usage with no hidden costs.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-content">
+                        <h3>Accurate Results</h3>
+                        <p>Our tools use real-time data from global servers to provide accurate CDN detection and performance metrics. Updated hourly.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📚</div>
+                    <div class="feature-content">
+                        <h3>Expert Guides</h3>
+                        <p>Learn how to choose, set up, and optimize CDNs with our step-by-step tutorials written by industry experts.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-content">
+                        <h3>Mobile-Friendly</h3>
+                        <p>Use our CDN tools on any device - desktop, tablet, or smartphone. Fully responsive design for all screen sizes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guides Section -->
+    <section class="guides-section">
+        <div class="container">
+            <h2 class="section-title">Latest CDN Guides & Tutorials</h2>
+            <div class="guides-grid">
+                <!-- Guide 1 -->
+                <div class="guide-card">
+                    <img src="/assets/guide-1.jpg" alt="How to Choose the Best CDN for Your Website">
+                    <div class="guide-content">
+                        <h3>How to Choose the Best CDN for Your Website (2024)</h3>
+                        <p>A complete guide to selecting the right CDN provider based on your traffic, budget, and technical needs. Includes comparison charts and case studies.</p>
+                        <a href="/guides/choose-best-cdn.html">Read More →</a>
+                    </div>
+                </div>
+                <!-- Guide 2 -->
+                <div class="guide-card">
+                    <img src="/assets/guide-2.jpg" alt="How to Set Up Cloudflare CDN for Free">
+                    <div class="guide-content">
+                        <h3>How to Set Up Cloudflare CDN for Free (Step-by-Step)</h3>
+                        <p>Learn how to install and configure Cloudflare CDN to boost your website speed and security. Includes troubleshooting tips for common issues.</p>
+                        <a href="/guides/setup-cloudflare-cdn.html">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cookie Banner (SENSE Compliance) -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="container cookie-container">
+            <p>We use cookies to improve your experience and analyze traffic. By using our site, you agree to our <a href="/privacy.html">Privacy Policy</a>.</p>
+            <button id="acceptCookie" class="btn-cookie">Accept Cookies</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>CDNFind</h4>
+                    <p>Your trusted source for free CDN tools, performance testing, and expert guides. Helping website owners optimize their CDN strategy since 2024.</p>
+                    <p>© 2024 CDNFind (cdnfind.com). All rights reserved.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Tools</h4>
+                    <ul>
+                        <li><a href="/tools/cdn-checker.html">CDN Checker</a></li>
+                        <li><a href="/tools/cdn-speed-test.html">CDN Speed Test</a></li>
+                        <li><a href="/tools/cdn-comparison.html">CDN Comparison</a></li>
+                        <li><a href="/tools/cdn-latency-test.html">CDN Latency Test</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="/guides.html">CDN Guides</a></li>
+                        <li><a href="/about.html">About Us</a></li>
+                        <li><a href="/contact.html">Contact</a></li>
+                        <li><a href="/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/privacy.html">Privacy Policy</a></li>
+                        <li><a href="/terms.html">Terms of Service</a></li>
+                        <li><a href="/disclaimer.html">Disclaimer</a></li>
+                        <li><a href="/cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>cdnfind.com is not affiliated with any CDN provider. All trademarks are the property of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core JavaScript (No External Dependencies) -->
+    <script>
+        // Mobile menu toggle functionality
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', function() {
+            if (mobileMenu.style.display === 'block') {
+                mobileMenu.style.display = 'none';
+            } else {
+                mobileMenu.style.display = 'block';
+            }
+        });
+
+        // Cookie banner functionality for SENSE compliance
+        const cookieBanner = document.getElementById('cookieBanner');
+        const acceptCookieBtn = document.getElementById('acceptCookie');
+        
+        // Show cookie banner if not accepted
+        if (!localStorage.getItem('cookieAccepted')) {
+            cookieBanner.style.display = 'block';
+        }
+        
+        // Handle cookie acceptance
+        acceptCookieBtn.addEventListener('click', function() {
+            localStorage.setItem('cookieAccepted', 'true');
+            cookieBanner.style.display = 'none';
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
